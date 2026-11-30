@@ -1,0 +1,161 @@
+<!doctype html>
+<!-- COMENTADO -->
+<!-- lang="es" → idioma de la página (lectores de pantalla y traductores lo usan). -->
+<!--      data-bs-theme="light" → tema claro de Bootstrap. Si lo cambias a "dark", -->
+<!--      todos los componentes cambian de color solos, sin tocar una línea de CSS. -->
+<html lang="es" data-bs-theme="light">
+  <head>
+    <meta charset="utf-8" />
+    <!-- viewport: sin esta línea la web se vería como en un ordenador dentro del móvil. -->
+    <!--      width=device-width = usa el ancho real del aparato. -->
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Tienda de productos Sony - práctica de Diseño de Interfaces Web" />
+    <!-- PÁGINA 2 · DETALLE DE PRODUCTO (plantilla "product"). -->
+    <!--      Dos columnas: foto a la izquierda, información y compra a la derecha. -->
+    <title>PlayStation 5 · Mi Tienda Online</title>
+    <!-- Bootstrap 5.3.3 (solo CSS: en esta práctica no se usa JavaScript) -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <!-- Hoja de estilos propia: siempre después de Bootstrap para poder sobrescribir -->
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- ======== CABECERA (plantilla "headers" de Bootstrap) ========
+         Sin JavaScript: la navegación son enlaces normales y siempre visible. -->
+    <!-- sticky-top = la cabecera se queda pegada arriba al hacer scroll. -->
+    <!--            bg-body = fondo del color del cuerpo; border-bottom = línea separadora. -->
+    <header class="border-bottom bg-body sticky-top">
+      <div class="container">
+        <!-- d-flex = coloca los hijos en fila (flexbox). -->
+        <!--              flex-wrap = si no caben, bajan a la línea siguiente (clave en móvil). -->
+        <!--              justify-content-center = los centra horizontalmente. -->
+        <header class="d-flex flex-wrap justify-content-center py-3">
+          <a href="index.html" class="d-flex align-items-center mb-3 mb-md-0 me-md-auto link-body-emphasis text-decoration-none">
+            <svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" fill="currentColor" class="me-2 text-primary" viewBox="0 0 16 16" aria-hidden="true">
+              <path d="M0 1.5A.5.5 0 0 1 .5 1H2a.5.5 0 0 1 .485.379L2.89 3H14.5a.5.5 0 0 1 .491.592l-1.5 8A.5.5 0 0 1 13 12H4a.5.5 0 0 1-.491-.408L2.01 3.607 1.61 2H.5a.5.5 0 0 1-.5-.5zM3.102 4l1.313 7h8.17l1.313-7H3.102z"/>
+              <path d="M5 12a2 2 0 1 0 0 4 2 2 0 0 0 0-4zm7 0a2 2 0 1 0 0 4 2 2 0 0 0 0-4zm-7 1a1 1 0 1 1 0 2 1 1 0 0 1 0-2zm7 0a1 1 0 1 1 0 2 1 1 0 0 1 0-2z"/>
+            </svg>
+            <span class="fs-4 fw-semibold">Mi Tienda Online</span>
+          </a>
+          <!-- nav-pills = menú de "pastillas". align-items-center = centra verticalmente -->
+          <!--              el texto con el logo. Cada enlace es un <li class="nav-item"> con <a class="nav-link">. -->
+          <ul class="nav nav-pills align-items-center">
+            <li class="nav-item"><a href="index.html" class="nav-link">Inicio</a></li>
+            <li class="nav-item"><a href="index.html#productos" class="nav-link">Productos</a></li>
+            <li class="nav-item"><a href="producto.html" class="nav-link">Detalle</a></li>
+            <li class="nav-item"><a href="carrito.html" class="nav-link">Carrito <span class="badge text-bg-primary">3</span></a></li>
+            <li class="nav-item"><a href="factura.html" class="nav-link">Factura</a></li>
+          </ul>
+        </header>
+      </div>
+    </header>
+    <!-- container = caja centrada con márgenes laterales automáticos (ancho máximo -->
+    <!--          según el tamaño de pantalla). py-4 = relleno vertical. -->
+    <main class="container py-4">
+      <!-- ======== DETALLE (plantilla "product" de Bootstrap) ======== -->
+      <nav aria-label="migas de pan">
+        <!-- breadcrumb = migas de pan: dónde estás dentro de la web. -->
+        <ol class="breadcrumb">
+          <li class="breadcrumb-item"><a href="index.html">Inicio</a></li>
+          <li class="breadcrumb-item"><a href="index.html#productos">Catálogo</a></li>
+          <li class="breadcrumb-item active" aria-current="page">PlayStation 5</li>
+        </ol>
+      </nav>
+
+      <div class="row g-5">
+        <div class="col-md-6">
+          <!-- card-img-top = la imagen va arriba, a todo el ancho de la tarjeta. -->
+          <!--                   loading="lazy" = el navegador solo la descarga cuando se acerca. -->
+          <!--                   width/height evitan que la página "salte" al cargar. -->
+          <!-- img-fluid = la imagen nunca se sale de su columna. rounded-4 = esquinas redondeadas. -->
+          <!--            .foto-producto (CSS) fija proporción 1:1 y object-fit: contain. -->
+          <img src="images/playstation5.jpg" class="img-fluid rounded-4 border foto-producto" alt="Consola PlayStation 5 sobre fondo blanco" width="700" height="700" />
+        </div>
+        <div class="col-md-6">
+          <span class="badge text-bg-primary mb-2">Nuevo</span>
+          <h1 class="h2 fw-semibold">PlayStation 5</h1>
+          <p class="producto-precio-pagina mb-3">549,99 €</p>
+          <p class="lead fs-6 text-body-secondary">
+            La consola de nueva generación de Sony: carga ultrarrápida con SSD, gráficos 4K
+            y un mando DualSense con respuesta háptica.
+          </p>
+
+          <!-- Tabla de características (propiedades de tablas del temario) -->
+          <!-- table = estilos de tabla de Bootstrap. table-sm = filas más compactas. -->
+          <!--            .tabla-especificaciones es propia: anchura de la primera columna. -->
+          <table class="table table-sm tabla-especificaciones">
+            <!-- caption = título de la tabla. Se estiliza en CSS con caption-side: top. -->
+            <caption>Características técnicas del modelo con lector de discos</caption>
+            <tbody>
+              <!-- scope="row" = esta celda es la cabecera de su fila (accesibilidad). -->
+              <tr><th scope="row">Procesador</th><td>AMD Zen 2, 8 núcleos a 3,5 GHz</td></tr>
+              <tr><th scope="row">Memoria</th><td>16 GB GDDR6</td></tr>
+              <tr><th scope="row">Almacenamiento</th><td>SSD NVMe de 825 GB</td></tr>
+              <tr><th scope="row">Resolución máxima</th><td>8K (salida HDMI 2.1)</td></tr>
+              <tr><th scope="row">Incluye</th><td>Consola, mando DualSense, cable HDMI y base</td></tr>
+            </tbody>
+          </table>
+
+          <!-- Formulario HTML: la cantidad se elige con un select, sin JS -->
+          <!-- action = página a la que va al pulsar el botón. method="get" pasa los datos -->
+          <!--                en la URL (para una práctica va sobrado). Sin JS no hay otra forma. -->
+          <form action="carrito.html" method="get" class="row g-2 align-items-end mt-4">
+            <div class="col-4">
+              <!-- for="cantidad" debe coincidir con el id del campo: así al pulsar el texto -->
+              <!--                se activa el campo (y los lectores de pantalla lo leen bien). -->
+              <label for="cantidad" class="form-label">Cantidad</label>
+              <!-- form-select = desplegable con el estilo de Bootstrap. -->
+              <select class="form-select" id="cantidad" name="cantidad">
+                <option>1</option><option>2</option><option>3</option><option>4</option>
+              </select>
+            </div>
+            <div class="col-8 d-grid gap-2 d-sm-flex">
+              <button type="submit" class="btn btn-primary flex-fill">Añadir al carrito</button>
+              <a href="index.html#productos" class="btn btn-outline-secondary">Seguir mirando</a>
+            </div>
+          </form>
+
+          <p class="small text-body-secondary mt-3 mb-0">Envío gratis · Devolución en 14 días · Garantía de 3 años</p>
+        </div>
+      </div>
+    </main>
+
+    <!-- ======== PIE (plantilla "footers" de Bootstrap) ======== -->
+    <!-- text-body-secondary = texto en gris suave. id="contacto" = destino del enlace del pie. -->
+    <footer class="text-body-secondary py-5 border-top" id="contacto">
+      <div class="container">
+        <!-- gy-4 = separación vertical entre columnas cuando se apilan en móvil. -->
+        <div class="row gy-4">
+          <div class="col-lg-6">
+            <h2 class="h6 text-uppercase text-body mb-3">Sobre la tienda</h2>
+            <p class="mb-1">
+              Tienda no oficial de &copy; Sony, hecha como práctica de la asignatura
+              <em>Diseño de Interfaces Web</em>. Ningún pedido es real.
+            </p>
+            <p class="mb-0 small">
+              Miguel Ángel Antúnez y Salah Rachid · 2.º DAW · IES Kursaal
+            </p>
+          </div>
+          <div class="col-6 col-lg-3">
+            <h2 class="h6 text-uppercase text-body mb-3">Enlaces</h2>
+            <!-- list-unstyled = quita las viñetas y el margen de la lista. small = letra pequeña. -->
+            <ul class="list-unstyled small">
+              <li class="mb-1"><a href="index.html#productos">Catálogo</a></li>
+              <li class="mb-1"><a href="carrito.html">Carrito</a></li>
+              <li class="mb-1"><a href="checkout.html">Datos de envío</a></li>
+              <li class="mb-0"><a href="factura.html">Factura</a></li>
+            </ul>
+          </div>
+          <div class="col-6 col-lg-3">
+            <h2 class="h6 text-uppercase text-body mb-3">Contacto</h2>
+            <ul class="list-unstyled small">
+              <li class="mb-1"><a href="#">GitHub</a></li>
+              <li class="mb-1"><a href="#">Correo</a></li>
+              <li class="mb-0"><a href="#">Instagram</a></li>
+            </ul>
+          </div>
+        </div>
+        <p class="small mb-0 pt-4">Práctica sin JavaScript: toda la interacción se resuelve con enlaces, formularios HTML y CSS.</p>
+      </div>
+    </footer>
+  </body>
+</html>
