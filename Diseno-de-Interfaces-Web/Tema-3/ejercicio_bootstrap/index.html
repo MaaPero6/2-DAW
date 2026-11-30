@@ -53,7 +53,9 @@
           <ul class="nav nav-pills align-items-center">
             <li class="nav-item"><a href="index.html" class="nav-link active">Inicio</a></li>
             <li class="nav-item"><a href="index.html#productos" class="nav-link">Productos</a></li>
-            <li class="nav-item"><a href="producto.html" class="nav-link">Detalle</a></li>
+            <li class="nav-item nav-detalle"><a href="producto.html" class="nav-link">Detalle</a></li>
+            <li class="nav-item nav-secundario"><a href="nosotros.html" class="nav-link">Equipo</a></li>
+            <li class="nav-item nav-secundario"><a href="contacto.html" class="nav-link">Contacto</a></li>
             <li class="nav-item"><a href="carrito.html" class="nav-link">Carrito <span class="badge text-bg-primary">3</span></a></li>
             <li class="nav-item"><a href="factura.html" class="nav-link">Factura</a></li>
           </ul>
@@ -341,10 +343,8 @@
     </main>
 
     <!-- ======== PIE (plantilla "footers" de Bootstrap) ======== -->
-    <!-- text-body-secondary = texto en gris suave. id="contacto" = destino del enlace del pie. -->
-    <footer class="text-body-secondary py-5 border-top" id="contacto">
+    <footer class="text-body-secondary py-5 border-top" id="contacto-pie">
       <div class="container">
-        <!-- gy-4 = separación vertical entre columnas cuando se apilan en móvil. -->
         <div class="row gy-4">
           <div class="col-lg-6">
             <h2 class="h6 text-uppercase text-body mb-3">Sobre la tienda</h2>
@@ -355,14 +355,18 @@
             <p class="mb-0 small">
               Miguel Ángel Antúnez y Salah Rachid · 2.º DAW · IES Kursaal
             </p>
+            <p class="small mb-0 mt-3">
+              Aviso legal: los precios incluyen IVA. Esta web es un ejercicio académico
+              y no vende nada; las marcas citadas pertenecen a sus propietarios.
+            </p>
           </div>
           <div class="col-6 col-lg-3">
             <h2 class="h6 text-uppercase text-body mb-3">Enlaces</h2>
-            <!-- list-unstyled = quita las viñetas y el margen de la lista. small = letra pequeña. -->
             <ul class="list-unstyled small">
               <li class="mb-1"><a href="index.html#productos">Catálogo</a></li>
+              <li class="mb-1"><a href="nosotros.html">Quiénes somos</a></li>
+              <li class="mb-1"><a href="contacto.html">Contacto</a></li>
               <li class="mb-1"><a href="carrito.html">Carrito</a></li>
-              <li class="mb-1"><a href="checkout.html">Datos de envío</a></li>
               <li class="mb-0"><a href="factura.html">Factura</a></li>
             </ul>
           </div>
@@ -370,7 +374,7 @@
             <h2 class="h6 text-uppercase text-body mb-3">Contacto</h2>
             <ul class="list-unstyled small">
               <li class="mb-1"><a href="#">GitHub</a></li>
-              <li class="mb-1"><a href="#">Correo</a></li>
+              <li class="mb-1"><a href="contacto.html">Formulario</a></li>
               <li class="mb-0"><a href="#">Instagram</a></li>
             </ul>
           </div>

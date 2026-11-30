@@ -41,7 +41,9 @@
           <ul class="nav nav-pills align-items-center">
             <li class="nav-item"><a href="index.html" class="nav-link">Inicio</a></li>
             <li class="nav-item"><a href="index.html#productos" class="nav-link">Productos</a></li>
-            <li class="nav-item"><a href="producto.html" class="nav-link">Detalle</a></li>
+            <li class="nav-item nav-detalle"><a href="producto.html" class="nav-link active">Detalle</a></li>
+            <li class="nav-item nav-secundario"><a href="nosotros.html" class="nav-link">Equipo</a></li>
+            <li class="nav-item nav-secundario"><a href="contacto.html" class="nav-link">Contacto</a></li>
             <li class="nav-item"><a href="carrito.html" class="nav-link">Carrito <span class="badge text-bg-primary">3</span></a></li>
             <li class="nav-item"><a href="factura.html" class="nav-link">Factura</a></li>
           </ul>
@@ -73,6 +75,7 @@
         <div class="col-md-6">
           <span class="badge text-bg-primary mb-2">Nuevo</span>
           <h1 class="h2 fw-semibold">PlayStation 5</h1>
+          <p class="estrellas mb-1" aria-label="Valoración: 4,7 sobre 5">★★★★★ <span class="text-body-secondary small">4,7 · 128 opiniones</span></p>
           <p class="producto-precio-pagina mb-3">549,99 €</p>
           <p class="lead fs-6 text-body-secondary">
             La consola de nueva generación de Sony: carga ultrarrápida con SSD, gráficos 4K
@@ -88,9 +91,12 @@
             <tbody>
               <!-- scope="row" = esta celda es la cabecera de su fila (accesibilidad). -->
               <tr><th scope="row">Procesador</th><td>AMD Zen 2, 8 núcleos a 3,5 GHz</td></tr>
+              <tr><th scope="row">Gráficos</th><td>AMD RDNA 2, 10,28 TFLOPS</td></tr>
               <tr><th scope="row">Memoria</th><td>16 GB GDDR6</td></tr>
               <tr><th scope="row">Almacenamiento</th><td>SSD NVMe de 825 GB</td></tr>
               <tr><th scope="row">Resolución máxima</th><td>8K (salida HDMI 2.1)</td></tr>
+              <tr><th scope="row">Conectividad</th><td>Wi-Fi 6, Bluetooth 5.1, 2 × USB 3.2, Ethernet</td></tr>
+              <tr><th scope="row">Dimensiones</th><td>39 × 10,4 × 26 cm · 4,5 kg</td></tr>
               <tr><th scope="row">Incluye</th><td>Consola, mando DualSense, cable HDMI y base</td></tr>
             </tbody>
           </table>
@@ -114,14 +120,89 @@
             </div>
           </form>
 
-          <p class="small text-body-secondary mt-3 mb-0">Envío gratis · Devolución en 14 días · Garantía de 3 años</p>
+          <ul class="list-unstyled small text-body-secondary mt-3 mb-0">
+            <li>✓ Envío gratis a partir de 50 €</li>
+            <li>✓ Devolución en 14 días naturales</li>
+            <li>✓ Garantía oficial de 3 años</li>
+          </ul>
         </div>
       </div>
+
+      <!-- ======== OPINIONES: blockquote y comillas, todo CSS ======== -->
+      <section class="mt-5 resenas">
+        <h2 class="h4 fw-semibold mb-3">Opiniones de los clientes</h2>
+        <div class="row g-4">
+          <div class="col-md-4">
+            <blockquote class="blockquote mb-0">
+              <p class="small">«El salto de carga se nota muchísimo. Enciendes y estás jugando.»</p>
+              <footer class="blockquote-footer mb-0">Laura G. · <cite title="Fuente">compra verificada</cite></footer>
+            </blockquote>
+          </div>
+          <div class="col-md-4">
+            <blockquote class="blockquote mb-0">
+              <p class="small">«El mando es el mejor que he probado, los gatillos adaptativos son otro nivel.»</p>
+              <footer class="blockquote-footer mb-0">Daniel R. · <cite title="Fuente">compra verificada</cite></footer>
+            </blockquote>
+          </div>
+          <div class="col-md-4">
+            <blockquote class="blockquote mb-0">
+              <p class="small">«Grande, sí. Cabe en el hueco de la tele, pero mide bien antes.»</p>
+              <footer class="blockquote-footer mb-0">Marta S. · <cite title="Fuente">compra verificada</cite></footer>
+            </blockquote>
+          </div>
+        </div>
+      </section>
+
+      <!-- ======== RELACIONADOS: se reutiliza la plantilla "album" ======== -->
+      <section class="mt-5">
+        <h2 class="h4 fw-semibold mb-3">También te puede interesar</h2>
+        <!-- LA REJILLA: 1 tarjeta por fila en móvil, 2 a partir de "small" (576 px) -->
+        <!--              y 3 a partir de "medium" (768 px). g-4 = separación entre tarjetas. -->
+        <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 g-4">
+          <div class="col">
+            <!-- card = tarjeta de Bootstrap. h-100 = ocupa todo el alto de la columna, -->
+            <!--                así todas las tarjetas de una fila quedan igualadas. -->
+            <!--                shadow-sm = sombra suave. .product-card es clase propia (hover). -->
+            <article class="card product-card shadow-sm h-100">
+              <img src="images/dualsense5.jpg" class="card-img-top product-image" alt="Mando inalámbrico DualSense" width="100%" height="225" loading="lazy" />
+              <!-- flex-column + flex-grow-1 en el párrafo = el texto empuja el precio -->
+              <!--                y el botón al fondo, para que queden alineados en todas las tarjetas. -->
+              <div class="card-body d-flex flex-column">
+                <h3 class="h6 card-title">Mando inalámbrico DualSense</h3>
+                <p class="card-text flex-grow-1 small">Respuesta háptica y gatillos adaptativos.</p>
+                <span class="producto-precio mb-2">69,99 €</span>
+                <a href="producto.html" class="btn btn-outline-primary btn-sm w-100 mt-auto">Ver producto</a>
+              </div>
+            </article>
+          </div>
+          <div class="col">
+            <article class="card product-card shadow-sm h-100">
+              <img src="images/cascos-ps5.jpg" class="card-img-top product-image" alt="Auriculares inalámbricos" width="100%" height="225" loading="lazy" />
+              <div class="card-body d-flex flex-column">
+                <h3 class="h6 card-title">Auriculares inalámbricos</h3>
+                <p class="card-text flex-grow-1 small">Audio 3D y micrófono con cancelación de ruido.</p>
+                <span class="producto-precio mb-2">99,99 €</span>
+                <a href="producto.html" class="btn btn-outline-primary btn-sm w-100 mt-auto">Ver producto</a>
+              </div>
+            </article>
+          </div>
+          <div class="col">
+            <article class="card product-card shadow-sm h-100">
+              <img src="images/gafas-vr-ps5.jpg" class="card-img-top product-image" alt="PlayStation VR2" width="100%" height="225" loading="lazy" />
+              <div class="card-body d-flex flex-column">
+                <h3 class="h6 card-title">PlayStation VR2</h3>
+                <p class="card-text flex-grow-1 small">Realidad virtual con seguimiento ocular.</p>
+                <span class="producto-precio mb-2">599,99 €</span>
+                <a href="producto.html" class="btn btn-outline-primary btn-sm w-100 mt-auto">Ver producto</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
     </main>
 
     <!-- ======== PIE (plantilla "footers" de Bootstrap) ======== -->
-    <!-- text-body-secondary = texto en gris suave. id="contacto" = destino del enlace del pie. -->
-    <footer class="text-body-secondary py-5 border-top" id="contacto">
+    <footer class="text-body-secondary py-5 border-top" id="contacto-pie">
       <div class="container">
         <!-- gy-4 = separación vertical entre columnas cuando se apilan en móvil. -->
         <div class="row gy-4">
@@ -134,14 +215,19 @@
             <p class="mb-0 small">
               Miguel Ángel Antúnez y Salah Rachid · 2.º DAW · IES Kursaal
             </p>
+            <p class="small mb-0 mt-3">
+              Aviso legal: los precios incluyen IVA. Esta web es un ejercicio académico
+              y no vende nada; las marcas citadas pertenecen a sus propietarios.
+            </p>
           </div>
           <div class="col-6 col-lg-3">
             <h2 class="h6 text-uppercase text-body mb-3">Enlaces</h2>
             <!-- list-unstyled = quita las viñetas y el margen de la lista. small = letra pequeña. -->
             <ul class="list-unstyled small">
               <li class="mb-1"><a href="index.html#productos">Catálogo</a></li>
+              <li class="mb-1"><a href="nosotros.html">Quiénes somos</a></li>
+              <li class="mb-1"><a href="contacto.html">Contacto</a></li>
               <li class="mb-1"><a href="carrito.html">Carrito</a></li>
-              <li class="mb-1"><a href="checkout.html">Datos de envío</a></li>
               <li class="mb-0"><a href="factura.html">Factura</a></li>
             </ul>
           </div>
@@ -149,7 +235,7 @@
             <h2 class="h6 text-uppercase text-body mb-3">Contacto</h2>
             <ul class="list-unstyled small">
               <li class="mb-1"><a href="#">GitHub</a></li>
-              <li class="mb-1"><a href="#">Correo</a></li>
+              <li class="mb-1"><a href="contacto.html">Formulario</a></li>
               <li class="mb-0"><a href="#">Instagram</a></li>
             </ul>
           </div>

@@ -329,3 +329,37 @@ tr:hover .miniatura-carrito {
     margin: 1.5cm;
   }
 }
+
+/* ---------- 12. Valoraciones y opiniones ---------- */
+.estrellas {
+  color: #f0a92c;
+  letter-spacing: 0.18em; /* separa las estrellas */
+  font-size: 1.05rem;
+}
+
+/* blockquote: cita. Bootstrap ya la estiliza; aquí solo el borde izquierdo */
+.resenas blockquote {
+  border-left: 3px solid var(--azul-sony);
+  padding-left: 1rem;
+  background-color: #fff;
+  border-radius: 0 var(--radio) var(--radio) 0;
+  padding: 1rem 1rem 1rem 1.25rem;
+}
+
+/* ::before añade las comillas tipográficas sin escribir el carácter */
+.resenas blockquote p::before {
+  content: "«";
+  color: var(--azul-sony);
+  font-size: 1.4rem;
+  line-height: 0;
+}
+
+/* ---------- 13. Navegación en móvil ----------
+   En pantallas pequeñas se ocultan "Detalle", "Equipo" y "Contacto": siguen
+   accesibles desde el pie y desde las tarjetas, y la barra cabe en una línea. */
+@media (max-width: 575.98px) {
+  header .nav-detalle,
+  header .nav-secundario {
+    display: none;
+  }
+}
