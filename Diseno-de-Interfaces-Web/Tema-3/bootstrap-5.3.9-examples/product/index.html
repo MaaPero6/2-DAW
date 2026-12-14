@@ -1,4 +1,11 @@
 <!doctype html>
+<!--
+  MODIFICACIONES REALIZADAS (ejemplo Product):
+  7) Las tarjetas de producto pasan de 2 por fila a 3 por fila. Para ello
+     se unifican las cuatro filas originales en una sola rejilla Bootstrap
+     (row-cols-1 row-cols-md-3) y se añade una novena tarjeta.
+  La marca "CAMBIO 7" señala el bloque modificado.
+-->
 <html lang="en" data-bs-theme="auto">
   <head>
     <meta charset="utf-8" />
@@ -312,108 +319,140 @@
           class="product-device product-device-2 shadow-sm d-none d-md-block"
         ></div>
       </div>
-      <div class="d-md-flex flex-md-equal w-100 my-md-3 ps-md-3">
-        <div
-          class="text-bg-dark me-md-3 pt-3 px-3 pt-md-5 px-md-5 text-center overflow-hidden"
-        >
-          <div class="my-3 py-3">
-            <h2 class="display-5">Another headline</h2>
-            <p class="lead">And an even wittier subheading.</p>
-          </div>
+      <!-- ============================================================
+           CAMBIO 7: una sola rejilla con 3 tarjetas por fila.
+           Se sustituyen las cuatro filas flex de 2 tarjetas por una
+           rejilla Bootstrap row-cols-1 row-cols-md-3. Se conservan las
+           8 tarjetas originales y se añade una novena para completar
+           la última fila.
+           ============================================================ -->
+      <div class="row row-cols-1 row-cols-md-3 g-3 my-md-3 px-md-3">
+        <div class="col">
           <div
-            class="bg-body-tertiary shadow-sm mx-auto"
-            style="width: 80%; height: 300px; border-radius: 21px 21px 0 0"
-          ></div>
+            class="text-bg-dark h-100 pt-3 px-3 pt-md-5 px-md-5 text-center overflow-hidden"
+          >
+            <div class="my-3 p-3">
+              <h2 class="display-5">Another headline</h2>
+              <p class="lead">And an even wittier subheading.</p>
+            </div>
+            <div
+              class="bg-body-tertiary shadow-sm mx-auto"
+              style="width: 80%; height: 300px; border-radius: 21px 21px 0 0"
+            ></div>
+          </div>
         </div>
-        <div
-          class="bg-body-tertiary me-md-3 pt-3 px-3 pt-md-5 px-md-5 text-center overflow-hidden"
-        >
-          <div class="my-3 p-3">
-            <h2 class="display-5">Another headline</h2>
-            <p class="lead">And an even wittier subheading.</p>
-          </div>
+        <div class="col">
           <div
-            class="bg-dark shadow-sm mx-auto"
-            style="width: 80%; height: 300px; border-radius: 21px 21px 0 0"
-          ></div>
+            class="bg-body-tertiary h-100 pt-3 px-3 pt-md-5 px-md-5 text-center overflow-hidden"
+          >
+            <div class="my-3 p-3">
+              <h2 class="display-5">Another headline</h2>
+              <p class="lead">And an even wittier subheading.</p>
+            </div>
+            <div
+              class="bg-dark shadow-sm mx-auto"
+              style="width: 80%; height: 300px; border-radius: 21px 21px 0 0"
+            ></div>
+          </div>
         </div>
-      </div>
-      <div class="d-md-flex flex-md-equal w-100 my-md-3 ps-md-3">
-        <div
-          class="bg-body-tertiary me-md-3 pt-3 px-3 pt-md-5 px-md-5 text-center overflow-hidden"
-        >
-          <div class="my-3 p-3">
-            <h2 class="display-5">Another headline</h2>
-            <p class="lead">And an even wittier subheading.</p>
-          </div>
+        <div class="col">
           <div
-            class="bg-dark shadow-sm mx-auto"
-            style="width: 80%; height: 300px; border-radius: 21px 21px 0 0"
-          ></div>
+            class="bg-body-tertiary h-100 pt-3 px-3 pt-md-5 px-md-5 text-center overflow-hidden"
+          >
+            <div class="my-3 p-3">
+              <h2 class="display-5">Another headline</h2>
+              <p class="lead">And an even wittier subheading.</p>
+            </div>
+            <div
+              class="bg-dark shadow-sm mx-auto"
+              style="width: 80%; height: 300px; border-radius: 21px 21px 0 0"
+            ></div>
+          </div>
         </div>
-        <div
-          class="text-bg-primary me-md-3 pt-3 px-3 pt-md-5 px-md-5 text-center overflow-hidden"
-        >
-          <div class="my-3 py-3">
-            <h2 class="display-5">Another headline</h2>
-            <p class="lead">And an even wittier subheading.</p>
-          </div>
+        <div class="col">
           <div
-            class="bg-body-tertiary shadow-sm mx-auto"
-            style="width: 80%; height: 300px; border-radius: 21px 21px 0 0"
-          ></div>
+            class="text-bg-primary h-100 pt-3 px-3 pt-md-5 px-md-5 text-center overflow-hidden"
+          >
+            <div class="my-3 p-3">
+              <h2 class="display-5">Another headline</h2>
+              <p class="lead">And an even wittier subheading.</p>
+            </div>
+            <div
+              class="bg-body-tertiary shadow-sm mx-auto"
+              style="width: 80%; height: 300px; border-radius: 21px 21px 0 0"
+            ></div>
+          </div>
         </div>
-      </div>
-      <div class="d-md-flex flex-md-equal w-100 my-md-3 ps-md-3">
-        <div
-          class="bg-body-tertiary me-md-3 pt-3 px-3 pt-md-5 px-md-5 text-center overflow-hidden"
-        >
-          <div class="my-3 p-3">
-            <h2 class="display-5">Another headline</h2>
-            <p class="lead">And an even wittier subheading.</p>
-          </div>
+        <div class="col">
           <div
-            class="bg-body shadow-sm mx-auto"
-            style="width: 80%; height: 300px; border-radius: 21px 21px 0 0"
-          ></div>
+            class="bg-body-tertiary h-100 pt-3 px-3 pt-md-5 px-md-5 text-center overflow-hidden"
+          >
+            <div class="my-3 p-3">
+              <h2 class="display-5">Another headline</h2>
+              <p class="lead">And an even wittier subheading.</p>
+            </div>
+            <div
+              class="bg-body shadow-sm mx-auto"
+              style="width: 80%; height: 300px; border-radius: 21px 21px 0 0"
+            ></div>
+          </div>
         </div>
-        <div
-          class="bg-body-tertiary me-md-3 pt-3 px-3 pt-md-5 px-md-5 text-center overflow-hidden"
-        >
-          <div class="my-3 py-3">
-            <h2 class="display-5">Another headline</h2>
-            <p class="lead">And an even wittier subheading.</p>
-          </div>
+        <div class="col">
           <div
-            class="bg-body shadow-sm mx-auto"
-            style="width: 80%; height: 300px; border-radius: 21px 21px 0 0"
-          ></div>
+            class="bg-body-tertiary h-100 pt-3 px-3 pt-md-5 px-md-5 text-center overflow-hidden"
+          >
+            <div class="my-3 p-3">
+              <h2 class="display-5">Another headline</h2>
+              <p class="lead">And an even wittier subheading.</p>
+            </div>
+            <div
+              class="bg-body shadow-sm mx-auto"
+              style="width: 80%; height: 300px; border-radius: 21px 21px 0 0"
+            ></div>
+          </div>
         </div>
-      </div>
-      <div class="d-md-flex flex-md-equal w-100 my-md-3 ps-md-3">
-        <div
-          class="bg-body-tertiary me-md-3 pt-3 px-3 pt-md-5 px-md-5 text-center overflow-hidden"
-        >
-          <div class="my-3 p-3">
-            <h2 class="display-5">Another headline</h2>
-            <p class="lead">And an even wittier subheading.</p>
-          </div>
+        <div class="col">
           <div
-            class="bg-body shadow-sm mx-auto"
-            style="width: 80%; height: 300px; border-radius: 21px 21px 0 0"
-          ></div>
+            class="bg-body-tertiary h-100 pt-3 px-3 pt-md-5 px-md-5 text-center overflow-hidden"
+          >
+            <div class="my-3 p-3">
+              <h2 class="display-5">Another headline</h2>
+              <p class="lead">And an even wittier subheading.</p>
+            </div>
+            <div
+              class="bg-body shadow-sm mx-auto"
+              style="width: 80%; height: 300px; border-radius: 21px 21px 0 0"
+            ></div>
+          </div>
         </div>
-        <div
-          class="bg-body-tertiary me-md-3 pt-3 px-3 pt-md-5 px-md-5 text-center overflow-hidden"
-        >
-          <div class="my-3 py-3">
-            <h2 class="display-5">Another headline</h2>
-            <p class="lead">And an even wittier subheading.</p>
-          </div>
+        <div class="col">
           <div
-            class="bg-body shadow-sm mx-auto"
-            style="width: 80%; height: 300px; border-radius: 21px 21px 0 0"
-          ></div>
+            class="bg-body-tertiary h-100 pt-3 px-3 pt-md-5 px-md-5 text-center overflow-hidden"
+          >
+            <div class="my-3 p-3">
+              <h2 class="display-5">Another headline</h2>
+              <p class="lead">And an even wittier subheading.</p>
+            </div>
+            <div
+              class="bg-body shadow-sm mx-auto"
+              style="width: 80%; height: 300px; border-radius: 21px 21px 0 0"
+            ></div>
+          </div>
+        </div>
+        <!-- Novena tarjeta añadida para completar la última fila -->
+        <div class="col">
+          <div
+            class="text-bg-secondary h-100 pt-3 px-3 pt-md-5 px-md-5 text-center overflow-hidden"
+          >
+            <div class="my-3 p-3">
+              <h2 class="display-5">Another headline</h2>
+              <p class="lead">And an even wittier subheading.</p>
+            </div>
+            <div
+              class="bg-body-tertiary shadow-sm mx-auto"
+              style="width: 80%; height: 300px; border-radius: 21px 21px 0 0"
+            ></div>
+          </div>
         </div>
       </div>
     </main>

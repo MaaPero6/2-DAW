@@ -1,4 +1,11 @@
 <!doctype html>
+<!--
+  MODIFICACIONES REALIZADAS (ejemplo Pricing):
+  3) Se añaden dos tarjetas de precios más (de 3 a 5).
+  4) Se añaden dos columnas laterales (una a cada lado) alrededor de las
+     tarjetas, partiendo del código original.
+  Las marcas "CAMBIO 3" y "CAMBIO 4" señalan cada bloque modificado.
+-->
 <html lang="en" data-bs-theme="auto">
   <head>
     <meta charset="utf-8" />
@@ -255,9 +262,36 @@
         </div>
       </header>
       <main>
-        <div class="row row-cols-1 row-cols-md-3 mb-3 text-center">
-          <div class="col">
-            <div class="card mb-4 rounded-3 shadow-sm">
+        <!-- ============================================================
+             CAMBIO 4: fila exterior con dos columnas laterales (una a
+             cada lado). La zona central ocupa 6 columnas y cada lateral 3.
+             ============================================================ -->
+        <div class="row g-4 mb-3">
+          <!-- Columna lateral izquierda -->
+          <aside class="col-lg-3 order-lg-1">
+            <div class="position-sticky" style="top: 2rem">
+              <div class="card rounded-3 shadow-sm">
+                <div class="card-body">
+                  <h4 class="fst-italic">Why choose us?</h4>
+                  <ul class="list-unstyled mb-0">
+                    <li class="mb-2">No credit card required</li>
+                    <li class="mb-2">Cancel anytime</li>
+                    <li class="mb-2">24/7 customer support</li>
+                    <li>Secure payments</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </aside>
+
+          <!-- Zona central: tarjetas de precios -->
+          <div class="col-lg-6 order-lg-2">
+            <!-- CAMBIO 3: se añaden dos tarjetas más (5 en total).
+                 La rejilla usa 2 columnas por fila para que las tarjetas
+                 se lean bien dentro del espacio central. -->
+            <div class="row row-cols-1 row-cols-md-2 g-3 text-center">
+              <div class="col">
+                <div class="card h-100 rounded-3 shadow-sm">
               <div class="card-header py-3">
                 <h4 class="my-0 fw-normal">Free</h4>
               </div>
@@ -281,7 +315,7 @@
             </div>
           </div>
           <div class="col">
-            <div class="card mb-4 rounded-3 shadow-sm">
+            <div class="card h-100 rounded-3 shadow-sm">
               <div class="card-header py-3">
                 <h4 class="my-0 fw-normal">Pro</h4>
               </div>
@@ -301,8 +335,58 @@
               </div>
             </div>
           </div>
+          <!-- CAMBIO 3: nueva tarjeta "Team" -->
           <div class="col">
-            <div class="card mb-4 rounded-3 shadow-sm border-primary">
+            <div class="card h-100 rounded-3 shadow-sm">
+              <div class="card-header py-3">
+                <h4 class="my-0 fw-normal">Team</h4>
+              </div>
+              <div class="card-body">
+                <h1 class="card-title pricing-card-title">
+                  $39<small class="text-body-secondary fw-light">/mo</small>
+                </h1>
+                <ul class="list-unstyled mt-3 mb-4">
+                  <li>40 users included</li>
+                  <li>25 GB of storage</li>
+                  <li>Priority email support</li>
+                  <li>Help center access</li>
+                </ul>
+                <button
+                  type="button"
+                  class="w-100 btn btn-lg btn-outline-primary"
+                >
+                  Start free trial
+                </button>
+              </div>
+            </div>
+          </div>
+          <!-- CAMBIO 3: nueva tarjeta "Business" -->
+          <div class="col">
+            <div class="card h-100 rounded-3 shadow-sm">
+              <div class="card-header py-3">
+                <h4 class="my-0 fw-normal">Business</h4>
+              </div>
+              <div class="card-body">
+                <h1 class="card-title pricing-card-title">
+                  $59<small class="text-body-secondary fw-light">/mo</small>
+                </h1>
+                <ul class="list-unstyled mt-3 mb-4">
+                  <li>75 users included</li>
+                  <li>50 GB of storage</li>
+                  <li>Phone and email support</li>
+                  <li>SSO and audit logs</li>
+                </ul>
+                <button
+                  type="button"
+                  class="w-100 btn btn-lg btn-outline-primary"
+                >
+                  Contact sales
+                </button>
+              </div>
+            </div>
+          </div>
+          <div class="col">
+            <div class="card h-100 rounded-3 shadow-sm border-primary">
               <div class="card-header py-3 text-bg-primary border-primary">
                 <h4 class="my-0 fw-normal">Enterprise</h4>
               </div>
@@ -322,7 +406,29 @@
               </div>
             </div>
           </div>
+            </div>
+          </div>
+          <!-- CAMBIO 4: columna lateral derecha -->
+          <aside class="col-lg-3 order-lg-3">
+            <div class="position-sticky" style="top: 2rem">
+              <div class="card rounded-3 shadow-sm">
+                <div class="card-body">
+                  <h4 class="fst-italic">Need help?</h4>
+                  <p>
+                    Our team can help you choose the plan that best fits your
+                    project.
+                  </p>
+                  <a href="#" class="btn btn-outline-primary w-100"
+                    >Contact sales</a
+                  >
+                </div>
+              </div>
+            </div>
+          </aside>
         </div>
+        <!-- NOTA: la tabla comparativa conserva los tres planes originales
+             (Free, Pro y Enterprise). Para reflejar Team y Business habría que
+             añadir dos columnas y dos celdas por fila. -->
         <h2 class="display-6 text-center mb-4">Compare plans</h2>
         <div class="table-responsive">
           <table class="table text-center">

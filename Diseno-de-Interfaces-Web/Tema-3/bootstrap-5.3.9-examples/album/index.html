@@ -1,4 +1,10 @@
 <!doctype html>
+<!--
+  MODIFICACIONES REALIZADAS (ejemplo Album):
+  5) La galería pasa de 3 columnas (row-cols-md-3) a 2 columnas
+     (row-cols-md-2) en pantallas medianas y superiores.
+  La marca "CAMBIO 5" señala el bloque modificado.
+-->
 <html lang="en" data-bs-theme="auto">
   <head>
     <meta charset="utf-8" />
@@ -268,7 +274,8 @@
       </section>
       <div class="album py-5 bg-body-tertiary">
         <div class="container">
-          <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 g-3">
+          <!-- CAMBIO 5: de 3 columnas (row-cols-md-3) a 2 columnas (row-cols-md-2) -->
+          <div class="row row-cols-1 row-cols-sm-2 row-cols-md-2 g-3">
             <div class="col">
               <div class="card shadow-sm">
                 <svg
